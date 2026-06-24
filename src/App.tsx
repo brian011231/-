@@ -88,11 +88,14 @@ export default function App() {
             단, 일반적인 성과는<br />대부분의 멤버쉽 회원분들이 이루고 있습니다.
           </p>
 
-          <div className="bg-zinc-900 rounded-3xl p-10 border border-zinc-800 mb-20 relative mt-12 shadow-xl">
-            <div className="absolute -top-5 left-1/2 -translate-x-1/2 bg-red-600 text-white px-6 py-2 rounded-full text-base font-bold whitespace-nowrap shadow-lg tracking-wide">자주 묻는 질문</div>
-            <p className="text-xl text-center font-medium italic mt-6 break-keep leading-loose text-zinc-200">
-              "연애를 해본 적 없는 모쏠인데 멤버쉽에 가입하면 저도 승무원 같은 예쁜 여자를 만날 수 있을까요??"
-            </p>
+      <div className="mb-20 mt-16 flex flex-col items-center">
+            <div className="bg-red-600 text-white px-6 py-2 rounded-full text-sm font-bold shadow-lg tracking-wide mb-6">자주 묻는 질문</div>
+            <div className="flex items-start gap-4 max-w-[95%]">
+              <div className="w-12 h-12 rounded-full bg-zinc-800 flex items-center justify-center text-2xl shrink-0 border border-zinc-700 shadow-md">🙋‍♂️</div>
+              <div className="bg-white text-black px-6 py-5 rounded-3xl rounded-tl-none font-bold text-lg break-keep leading-relaxed shadow-xl">
+                "연애를 해본 적 없는 모쏠인데<br />멤버쉽에 가입하면 저도 승무원 같은<br />예쁜 여자를 만날 수 있을까요??"
+              </div>
+            </div>
           </div>
 
           <p className="text-xl text-zinc-300 text-center leading-loose font-medium break-keep mb-20">
@@ -188,13 +191,21 @@ export default function App() {
         </section>
 
         {/* Section 8: Pricing & Refund */}
-        <section className="py-24 px-6 border-b border-zinc-900 text-center">
-          <div className="bg-red-600 text-white rounded-[2.5rem] p-12 mb-20 shadow-[0_0_60px_rgba(220,38,38,0.3)] transform hover:scale-[1.02] transition-transform">
-            <h2 className="text-3xl font-black mb-8">한 달 트레이닝 비용</h2>
-            <div className="text-6xl font-black mb-10 tracking-tight">150,000<span className="text-3xl font-bold">원</span></div>
-            <p className="text-red-100 font-medium break-keep text-xl leading-relaxed">
-              매월 지정된 날짜에 익월 트레이닝 비용이 자동 결제됩니다.
-            </p>
+        <section className="py-32 px-6 border-b border-zinc-900 text-center bg-black">
+          <h2 className="text-4xl font-black text-white mb-20">CNA 수강료</h2>
+          <div className="border border-white rounded-[2rem] overflow-hidden max-w-sm mx-auto mb-20 shadow-[0_0_50px_rgba(255,255,255,0.05)] bg-black">
+            <div className="p-12 pb-8">
+              <p className="text-zinc-400 font-bold text-xl mb-8">한 달 트레이닝 비용</p>
+              <div className="flex justify-center mb-8">
+                <svg width="40" height="24" viewBox="0 0 40 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M4 4L20 20L36 4" stroke="#EF4444" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round"/>
+                </svg>
+              </div>
+              <div className="text-6xl font-black text-red-600 tracking-tighter drop-shadow-lg">150,000<span className="text-3xl font-bold ml-2">원</span></div>
+            </div>
+            <div className="border-t border-white p-6 bg-zinc-950 text-zinc-300 font-bold text-lg break-keep leading-relaxed">
+              매월 지정된 날짜에 익월 트레이닝 비용이<br />자동 결제됩니다.
+            </div>
           </div>
 
           <div className="bg-zinc-900 rounded-3xl aspect-video flex items-center justify-center border border-zinc-800 mb-24 shadow-2xl relative overflow-hidden group cursor-pointer">
@@ -220,6 +231,18 @@ export default function App() {
           <p className="text-xl text-zinc-300 font-medium text-center mb-16 break-keep leading-loose">
             요즘 미디어에는 남녀 심리에 대한<br />잘못된 정보가 너무 많습니다.
           </p>
+
+          <div className="flex flex-col items-center gap-4 mb-20 relative">
+            <div className="bg-zinc-300 text-black px-6 py-4 rounded-2xl font-bold text-lg -ml-16 shadow-lg transform -rotate-2">아우라를 만드는 방법</div>
+            <div className="bg-zinc-300 text-black px-6 py-4 rounded-2xl font-bold text-lg ml-16 shadow-lg transform rotate-1">자의식 해체 방법</div>
+            <div className="bg-white text-black px-6 py-4 rounded-2xl font-bold text-lg border-2 border-zinc-300 shadow-lg relative z-10 transform -rotate-1 mt-2">여자의 무의식을 조종하는 방법</div>
+            
+            <div className="flex flex-col gap-3 mt-8 mb-4">
+              <div className="w-1.5 h-1.5 bg-zinc-500 rounded-full"></div>
+              <div className="w-1.5 h-1.5 bg-zinc-500 rounded-full"></div>
+              <div className="w-1.5 h-1.5 bg-zinc-500 rounded-full"></div>
+            </div>
+          </div>
           
           <ul className="space-y-6 bg-zinc-900/50 p-10 rounded-3xl border border-zinc-800 mb-20">
             {[
@@ -237,25 +260,75 @@ export default function App() {
           </ul>
 
           <p className="text-xl leading-loose text-center font-medium break-keep mb-20 text-zinc-300">
-            이런 걸 배워봐야 변하지 않는 건 당연합니다.<br />표면의 기술만 다루고 있기 때문입니다.<br /><br /><br />
+            이런 걸 배워봐야 변하지 않는 건 당연합니다.<br />표면의 기술만 다루고 있기 때문입니다.
+          </p>
+
+          <div className="bg-zinc-950 p-8 rounded-[2.5rem] border border-zinc-800 mb-24 shadow-2xl relative">
+            <div className="absolute -top-6 left-1/2 -translate-x-1/2 bg-red-600 text-white px-6 py-2 rounded-full font-bold shadow-lg">현실에선 어땠나요?</div>
+            <div className="mt-8 flex items-start gap-4 mb-10">
+              <div className="w-12 h-12 rounded-full bg-zinc-800 flex items-center justify-center text-2xl shrink-0 border border-zinc-700 shadow-md">👨‍🏫</div>
+              <div className="bg-white text-black px-5 py-4 rounded-2xl rounded-tl-none font-bold text-lg break-keep leading-relaxed shadow-lg">
+                이 대사 외워서 그대로 써먹어보세요.<br/>무조건 먹힙니다!
+              </div>
+            </div>
+            <div className="flex items-start gap-4 flex-row-reverse mb-4">
+              <div className="w-12 h-12 rounded-full bg-zinc-800 flex items-center justify-center text-2xl shrink-0 border border-zinc-700 shadow-md">🤔</div>
+              <div className="bg-red-900 text-white px-5 py-4 rounded-2xl rounded-tr-none font-bold text-lg break-keep leading-relaxed shadow-lg border border-red-800 text-right">
+                <span className="text-red-300 text-sm block mb-1">(소개팅 적용 후...)</span>
+                상대방 반응이 왜이리 어색하지..?
+              </div>
+            </div>
+          </div>
+
+          <p className="text-xl leading-loose text-center font-medium break-keep mb-20 text-zinc-300">
             <span className="text-yellow-400 font-black text-3xl block my-12">진짜 변화는 내면의 성장에서 옵니다.</span>
             남자라면, 여자라면, 인간이라면 —<br />모두에게 보편적으로 작동하는 원리가 있습니다.<br /><br />이 원리를 이해하면, 어떤 상황에서도 본인이 직접 최적의 대처를 할 수 있습니다.
           </p>
 
+          <h3 className="text-2xl font-black text-center mb-10 text-white">대부분의 사람들이 대화에<br />실패하는 진짜 이유</h3>
+          
+          <div className="flex rounded-[2rem] overflow-hidden border-2 border-zinc-700 mb-24 shadow-2xl relative bg-zinc-800">
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-zinc-900 text-zinc-400 font-black text-sm px-4 py-2 rounded-full border-2 border-zinc-700 z-10 shadow-xl">VS</div>
+            <div className="flex-1 p-8 text-center pb-12 flex flex-col justify-center border-r border-zinc-700/50">
+              <div className="text-zinc-400 font-black mb-8 text-lg px-4 py-2 bg-zinc-900 rounded-xl inline-block mx-auto border border-zinc-700">타업체 강의</div>
+              <div className="text-zinc-200 font-black text-xl break-keep leading-relaxed mb-6">"이 상황엔<br />이렇게 하세요"</div>
+              <div className="text-sm text-zinc-500 font-bold bg-zinc-900/50 py-2 px-4 rounded-lg inline-block mx-auto">개별 상황 대처법</div>
+            </div>
+            <div className="flex-1 bg-red-600 p-8 text-center pb-12 flex flex-col justify-center">
+              <div className="text-red-600 font-black mb-8 text-lg px-4 py-2 bg-white rounded-xl inline-block mx-auto shadow-md">슈퍼내츄럴 CNA</div>
+              <div className="text-white font-black text-xl break-keep leading-relaxed drop-shadow-md mb-6">"왜 그렇게<br />해야 하는가"</div>
+              <div className="text-sm text-red-100 font-bold bg-red-700/50 py-2 px-4 rounded-lg inline-block mx-auto">원리와 본질 교육</div>
+            </div>
+          </div>
+
           <p className="text-xl leading-loose text-center font-medium text-zinc-300 break-keep mb-24">
-            다른 강의들은 "이 상황엔 이렇게 하세요" 같은 개별 상황 대처법만 가르칩니다.<br /><br />저희는 <strong className="text-white text-2xl mx-1 block my-6">"왜 그렇게 해야 하는가"</strong> 라는 원리부터 가르칩니다.<br /><br />원리를 알면, 가르치지 않은 상황에서도 본인이 답을 찾을 수 있기 때문입니다.<br /><br /><br />
+            원리를 알면, 가르치지 않은 상황에서도 본인이 답을 찾을 수 있기 때문입니다.<br /><br /><br />
             수천 시간의 연구와 수많은 실제 사례에서 검증된 남녀 관계의 정수를, 아낌없이 담았습니다.
           </p>
 
           <div className="bg-zinc-950 p-10 rounded-[2.5rem] border border-red-900/30 text-center mb-24 shadow-2xl relative overflow-hidden">
             <div className="absolute top-0 left-0 right-0 h-2 bg-gradient-to-r from-transparent via-red-500 to-transparent"></div>
             <h3 className="text-3xl font-black mb-12 text-red-500 break-keep leading-tight mt-6">여전히 여자를 만나기 위해<br />아직도 이런 것들을 하고 계신가요?</h3>
-            <ol className="text-left space-y-6 text-zinc-300 font-medium inline-block mb-16 w-full max-w-sm">
-              <li className="bg-zinc-900 p-6 rounded-2xl text-lg leading-relaxed break-keep border border-zinc-800">1. 소개팅 어플/ 결정사에 비싼 돈 갖다 바치기</li>
-              <li className="bg-zinc-900 p-6 rounded-2xl text-lg leading-relaxed break-keep border border-zinc-800">2. 개별 피드백도 못 받는 연애 강의만 수집</li>
-              <li className="bg-zinc-900 p-6 rounded-2xl text-lg leading-relaxed break-keep border border-zinc-800">3. 눈치보고 아쉬운 소리하며 주변에 소개팅 구걸</li>
-              <li className="bg-zinc-900 p-6 rounded-2xl text-lg leading-relaxed break-keep border border-zinc-800">4. 이상한 멘트만 달달 외우고 발전하고 있다는 착각하기</li>
-            </ol>
+            
+            <div className="grid grid-cols-1 gap-5 mb-16 text-left">
+              <div className="bg-zinc-900 border border-zinc-800 rounded-2xl p-6 flex items-center gap-5 shadow-lg">
+                <div className="text-red-500 font-black text-3xl italic w-8 text-center shrink-0">1</div>
+                <div className="text-zinc-300 font-bold text-lg leading-relaxed break-keep">소개팅 어플/ 결정사에<br />비싼 돈 갖다 바치기</div>
+              </div>
+              <div className="bg-zinc-900 border border-zinc-800 rounded-2xl p-6 flex items-center gap-5 shadow-lg">
+                <div className="text-red-500 font-black text-3xl italic w-8 text-center shrink-0">2</div>
+                <div className="text-zinc-300 font-bold text-lg leading-relaxed break-keep">개별 피드백도 못 받는<br />연애 강의만 수집</div>
+              </div>
+              <div className="bg-zinc-900 border border-zinc-800 rounded-2xl p-6 flex items-center gap-5 shadow-lg">
+                <div className="text-red-500 font-black text-3xl italic w-8 text-center shrink-0">3</div>
+                <div className="text-zinc-300 font-bold text-lg leading-relaxed break-keep">눈치보고 아쉬운 소리하며<br />주변에 소개팅 구걸</div>
+              </div>
+              <div className="bg-zinc-900 border border-zinc-800 rounded-2xl p-6 flex items-center gap-5 shadow-lg">
+                <div className="text-red-500 font-black text-3xl italic w-8 text-center shrink-0">4</div>
+                <div className="text-zinc-300 font-bold text-lg leading-relaxed break-keep">이상한 멘트만 달달 외우고<br />발전하고 있다는 착각하기</div>
+              </div>
+            </div>
+
             <p className="text-2xl font-black mb-12 break-keep text-white leading-loose">
               저희 체험판 강의만 잠깐 들어보셔도<br />생각이 완전히 달라지실겁니다
             </p>
